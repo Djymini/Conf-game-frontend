@@ -1,0 +1,9 @@
+{
+  "src/**/*.{js,jsx,ts,tsx}": [
+    "prettier --write",
+    "eslint --fix"
+  ],
+  "src/test/**/*.{unit,integration}.test.{ts,tsx}": [
+    "vitest run --related --passWithNoTests"
+  ]
+}
