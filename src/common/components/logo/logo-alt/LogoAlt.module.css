@@ -1,0 +1,45 @@
+.logo-alt {
+    width: 75px;
+    height: 75px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--text);
+    border: 2px solid var(--border);
+    border-radius: 25% 10%;
+    box-sizing: border-box;
+    padding: 4px;
+}
+
+.logo-alt-text {
+    font-size: 40px;
+    font-weight: 900;
+    line-height: 1;
+    letter-spacing: -3px;
+    text-align: center;
+}
+
+@media (max-width: 1024px) {
+    .logo-alt {
+        width: 60px;
+        height: 60px;
+        border: 1px solid var(--border);
+        padding: 3px;
+    }
+
+    .logo-alt-text {
+        font-size: 32px;
+    }
+};
+
+@media (max-width: 768px) {
+    .logo-alt {
+        width: 45px;
+        height: 45px;
+        padding: 2px;
+    }
+
+    .logo-alt-text {
+        font-size: 24px;
+    }
+};

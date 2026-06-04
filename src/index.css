@@ -79,28 +79,17 @@
 }
 
 :root {
-  --background: #E6F1FF;
-  --text: #012146;
-  --text-muted: #495675;
-  --border: #1D3255;
-  --accent: #0477FB;
-  --accent-bg: #B8D7FF;
-  --accent-border: #8ABDFF;
+  --background: var(--color-neutral-50);
+  --text: var(--color-neutral-950);
+  --text-muted: var(--color-neutral-700);
+  --border: var(--color-neutral-900);
+  --accent: var(--color-primary-400);
+  --accent-bg: var(--color-neutral-400);
+  --accent-border: var(--color-primary-200);
   --shadow:rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
-
 
   --sans: system-ui, 'SpaceGrotesk', SpaceGrotesk, sans-serif;
   --heading: system-ui, 'SpaceGrotesk', SpaceGrotesk, sans-serif;
-
-  font: 18px/145% var(--sans);
-  letter-spacing: 0.18px;
-  color-scheme: light dark;
-  color: var(--text);
-  background: var(--bg);
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
 
   @media (max-width: 1024px) {
     font-size: 16px;
@@ -109,18 +98,14 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #012146;
-    --text: #9ca3af;
-    --text-h: #f3f4f6;
-    --bg: #16171d;
-    --border: #2e303a;
-    --code-bg: #1f2028;
-    --accent: #0477FB;
-    --accent-bg: rgba(192, 132, 252, 0.15);
-    --accent-border: rgba(192, 132, 252, 0.5);
-    --social-bg: rgba(47, 48, 58, 0.5);
-    --shadow:
-      rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
+    --background: var(--color-neutral-950);
+    --text: var(--color-neutral-50);
+    --text-muted: var(--color-neutral-300);
+    --border: var(--color-neutral-100);
+    --accent: var(--color-primary-600);
+    --accent-bg: var(--color-neutral-600);
+    --accent-border: var(--color-primary-800);
+    --shadow:rgba(255, 255, 255, 0.4) 0 10px 15px -3px, rgba(255, 255, 255, 0.25) 0 4px 6px -2px;
   }
 
   #social .button-icon {
@@ -135,11 +120,12 @@
   display: flex;
   flex-direction: column;
   box-sizing: border-box;
-  font-family: var(--sans)
+  font-family: var(--sans);
 }
 
 body {
   margin: 0;
+  background-color: var(var(--background));
 }
 
 h1,

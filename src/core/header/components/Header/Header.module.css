@@ -1,6 +1,8 @@
 .header {
+    position: sticky;
     width: 100%;
     height: fit-content;
+    background-color: var(--background);
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -13,23 +15,6 @@
     justify-content: space-between;
     align-items: center;
     gap: 8px;
-}
-
-.logo-alt {
-    width: 75px;
-    height: 75px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    border: 1px solid black;
-    border-radius: 25% 10%;
-}
-
-.logo-alt-text {
-    font-size: 40px;
-    font-weight: 900;
-    letter-spacing: -3px;
-    text-align: center;
 }
 
 .end-header {

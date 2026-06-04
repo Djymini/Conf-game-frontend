@@ -24,9 +24,12 @@ export const PrimaryButton: React.FC<PrimaryButtonProps> = ({
 }) => {
   return (
     <Button
-      className={className}
       label={label}
-      pt={outlined ? PrimaryButtonOutlinePt(size) : PrimaryButtonPt(size)}
+      pt={
+        outlined
+          ? PrimaryButtonOutlinePt(size, className)
+          : PrimaryButtonPt(size, className)
+      }
       icon={icon}
       iconPos={iconPosition}
       onClick={action}

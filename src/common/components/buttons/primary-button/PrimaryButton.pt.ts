@@ -12,9 +12,13 @@ const iconSizeClasses: Record<ButtonSize, string> = {
   lg: "!text-xl sm:!text-2xl [text-shadow:0_0_1.5px_currentColor] !mr-2",
 };
 
-export const PrimaryButtonPt = (size: ButtonSize) => ({
+export const PrimaryButtonPt = (
+  size: ButtonSize,
+  externalClass: string = "",
+) => ({
   root: () => ({
     className: [
+      externalClass,
       "w-full sm:w-auto flex items-center justify-center font-bold !rounded-full border-none cursor-pointer transition duration-150 active:scale-95 select-none",
       sizeClasses[size],
       "bg-primary-500 hover:bg-primary-700 active:bg-primary-800 text-neutral-50 hover:text-neutral-100",
@@ -27,9 +31,13 @@ export const PrimaryButtonPt = (size: ButtonSize) => ({
   }),
 });
 
-export const PrimaryButtonOutlinePt = (size: ButtonSize) => ({
+export const PrimaryButtonOutlinePt = (
+  size: ButtonSize,
+  externalClass: string = "",
+) => ({
   root: () => ({
     className: [
+      externalClass,
       "w-full sm:w-auto flex items-center justify-center font-bold !rounded-full border cursor-pointer transition duration-150 active:scale-95 select-none",
       sizeClasses[size],
       "bg-transparent hover:bg-neutral-200 active:bg-neutral-300 text-neutral-900 hover:text-neutral-700 border-neutral-300",

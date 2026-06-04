@@ -5,6 +5,7 @@ import { AuthMenuButton } from "@/common/components/buttons/auth-menu-button/Aut
 //import { useState } from "react";
 import { SidebarMenuButton } from "@/common/components/buttons/sidebar-menu-button/SidebarMenuButton";
 import { LinkButton } from "@/common/components/buttons/link-button/LinkButton";
+import { LogoAlt } from "@/common/components/logo/logo-alt/LogoAlt";
 
 interface HeaderProps {
   authenticated: boolean;
@@ -30,13 +31,11 @@ export const Header: React.FC<HeaderProps> = ({ authenticated }) => {
   return (
     <header className={styles["header"]}>
       <div className={styles["start-header"]}>
-        <div className={styles["logo-alt"]}>
-          <p className={styles["logo-alt-text"]}>CG</p>
-        </div>
+        <LogoAlt />
         {links.map((link) => (
           <LinkButton
             key={link.path}
-            className="hidden md:block"
+            className="!hidden md:!block"
             label={link.text}
             link={link.path}
           />
@@ -50,7 +49,7 @@ export const Header: React.FC<HeaderProps> = ({ authenticated }) => {
         ) : (
           <>
             <PrimaryButton
-              className="hidden md:block"
+              className="!hidden md:!block"
               label="S'inscrire"
               outlined={true}
               icon="pi pi-sign-in"
@@ -58,7 +57,7 @@ export const Header: React.FC<HeaderProps> = ({ authenticated }) => {
               action={() => console.log("click sur bouton")}
             />
             <PrimaryButton
-              className="hidden md:block"
+              className="!hidden md:!block"
               label="Connexion"
               outlined={false}
               icon="pi pi-user"
