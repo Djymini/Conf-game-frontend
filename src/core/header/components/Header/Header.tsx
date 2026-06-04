@@ -6,6 +6,7 @@ import { AuthMenuButton } from "@/common/components/buttons/auth-menu-button/Aut
 import { SidebarMenuButton } from "@/common/components/buttons/sidebar-menu-button/SidebarMenuButton";
 import { LinkButton } from "@/common/components/buttons/link-button/LinkButton";
 import { LogoAlt } from "@/common/components/logo/logo-alt/LogoAlt";
+import { useNavigate } from "react-router";
 
 interface HeaderProps {
   authenticated: boolean;
@@ -13,6 +14,7 @@ interface HeaderProps {
 
 export const Header: React.FC<HeaderProps> = ({ authenticated }) => {
   //const [visible, setVisible] = useState(false);
+  const navigate = useNavigate();
 
   const links: Link[] = [
     { text: "Accueil", path: "/" },
@@ -54,7 +56,7 @@ export const Header: React.FC<HeaderProps> = ({ authenticated }) => {
               outlined={true}
               icon="pi pi-sign-in"
               iconPosition="left"
-              action={() => console.log("click sur bouton")}
+              action={() => navigate("/register")}
             />
             <PrimaryButton
               className="!hidden md:!block"
@@ -62,7 +64,7 @@ export const Header: React.FC<HeaderProps> = ({ authenticated }) => {
               outlined={false}
               icon="pi pi-user"
               iconPosition="left"
-              action={() => console.log("click sur bouton")}
+              action={() => navigate("/login")}
             />
           </>
         )}

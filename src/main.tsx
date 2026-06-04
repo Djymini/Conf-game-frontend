@@ -6,11 +6,14 @@ import { PrimeReactProvider } from "primereact/api";
 import "primereact/resources/themes/lara-light-cyan/theme.css";
 import "primeicons/primeicons.css";
 import Tailwind from "primereact/passthrough/tailwind";
+import { BrowserRouter } from "react-router";
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
     <PrimeReactProvider value={{ unstyled: true, pt: Tailwind }}>
-      <App />
+      <BrowserRouter>
+        <App />
+      </BrowserRouter>
     </PrimeReactProvider>
   </StrictMode>,
 );

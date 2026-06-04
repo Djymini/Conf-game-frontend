@@ -1,6 +1,7 @@
 import { LinkButton } from "@/common/components/buttons/link-button/LinkButton";
 import { LogoAlt } from "@/common/components/logo/logo-alt/LogoAlt";
 import React from "react";
+import { Link } from "react-router";
 
 export const Footer: React.FC = () => {
   const currentYear = new Date().getFullYear();
@@ -39,7 +40,7 @@ export const Footer: React.FC = () => {
           </h3>
           <ul className="flex flex-col gap-2">
             <li>
-              <LinkButton label="Accueil" link="/home" size="sm" />
+              <LinkButton label="Accueil" link="/" size="sm" />
             </li>
             <li>
               <LinkButton label="Conférences" link="/conferences" size="sm" />
@@ -53,10 +54,10 @@ export const Footer: React.FC = () => {
           </h3>
           <ul className="flex flex-col gap-2">
             <li>
-              <LinkButton label="S'inscrire" link="/speakers/apply" size="sm" />
+              <LinkButton label="S'inscrire" link="/register" size="sm" />
             </li>
             <li>
-              <LinkButton label="FAQ" link="/faq" size="sm" />
+              <LinkButton label="FAQ" link="/" size="sm" />
             </li>
           </ul>
         </div>
@@ -84,24 +85,21 @@ export const Footer: React.FC = () => {
         <div className="max-w-7xl mx-auto px-4 py-6 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-neutral-500">
           <div>&copy; {currentYear} ConfGame. Tous droits réservés.</div>
           <div className="flex gap-6 items-center">
-            <a
-              href="/legal"
+            <Link
               className="hover:text-neutral-300 transition-colors"
+              to="/legal"
             >
               Mentions légales
-            </a>
-            <a
-              href="/privacy"
+            </Link>
+            <Link
               className="hover:text-neutral-300 transition-colors"
+              to="/privacy"
             >
               Confidentialité
-            </a>
-            <a
-              href="/terms"
-              className="hover:text-neutral-300 transition-colors"
-            >
+            </Link>
+            <Link className="hover:text-neutral-300 transition-colors" to="/">
               CGU / CGV
-            </a>
+            </Link>
           </div>
         </div>
       </div>
