@@ -1,7 +1,9 @@
-export const LoginPage: React.FC = () => {
+import { LoginForm } from "../components/login-form/LoginForm";
+
+export function LoginPage() {
   return (
     <main>
-      <p>Home page</p>
+      <LoginForm />
     </main>
   );
-};
+}

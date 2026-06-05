@@ -1,9 +1,9 @@
-import { FormContact } from "../components/FormContact";
+import { ContactForm } from "../components/ContactForm";
 
 export function ContactPage() {
   return (
     <main>
-      <FormContact />
+      <ContactForm />
     </main>
   );
 }

@@ -1,7 +1,9 @@
+import { RegisterForm } from "../components/register-form/RegisterForm";
+
 export const RegisterPage: React.FC = () => {
   return (
     <main>
-      <p>Register page</p>
+      <RegisterForm />
     </main>
   );
 };

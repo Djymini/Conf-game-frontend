@@ -1,7 +1,7 @@
 import { PrimaryButton } from "@/common/components/buttons/primary-button/PrimaryButton";
-import styles from "./FormContact.module.css";
+import styles from "./ContactForm.module.css";
 
-export function FormContact() {
+export function ContactForm() {
   const handleSubmit = () => console.log("Contact : ");
   return (
     <section className={styles.pageContainer}>

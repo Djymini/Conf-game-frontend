@@ -1,0 +1,176 @@
+.pageContainer {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 128px 20px;
+  box-sizing: border-box;
+}
+
+.legalContainer {
+  composes: pageContainer;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 60px 24px;
+}
+
+.pageTitle {
+  margin-bottom: 32px;
+  text-align: center;
+  letter-spacing: -0.02em;
+}
+
+.formCard {
+  background-color: var(--card-dark);
+  border-radius: 24px;
+  width: 100%;
+  max-width: 520px;
+  padding: 40px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+  box-sizing: border-box;
+}
+
+.legalCard {
+  composes: formCard;
+  max-width: 850px;
+  padding: 48px;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 24px;
+  text-align: start;
+}
+
+.formGroup label {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.inputField, .textareaField {
+  background-color: rgba(255, 255, 255, 0.02);
+  border: 1px solid var(--input-border);
+  border-radius: 8px;
+  padding: 14px 16px;
+  color: var(--text);
+  font-size: 15px;
+  transition: all 0.2s ease;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.inputField:focus, .textareaField:focus {
+  outline: none;
+  border-color: var(--input-focus);
+  background-color: rgba(255, 255, 255, 0.04);
+}
+
+.textareaField {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.formOptions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 32px;
+  gap: 12px;
+}
+
+.checkboxLabel {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 14px;
+  color: var(--text);
+  cursor: pointer;
+  line-height: 1.4;
+}
+
+.checkboxInput {
+  accent-color: var(--accent);
+  margin-top: 3px;
+  transform: scale(1.1);
+}
+
+.inlineLink {
+  color: var(--text-muted);
+  font-size: 14px;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.inlineLink:hover {
+  color: var(--text);
+}
+
+.submitButton {
+  background-color: var(--accent);
+  color: var(--text);
+  border: none;
+  padding: 16px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+  transition: background-color 0.2s ease;
+}
+
+.submitButton:hover {
+  background-color: var(--accent-hover);
+}
+
+.formFooter {
+  margin-top: 24px;
+  text-align: center;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.formFooterLink {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.legalContent h2 {
+  font-size: 20px;
+  margin-top: 32px;
+  margin-bottom: 12px;
+  color: var(--text);
+  border-bottom: 1px solid var(--input-border);
+  padding-bottom: 8px;
+}
+
+.legalContent p {
+  font-size: 15px;
+  color: var(--text-muted);
+  line-height: 1.7;
+  margin-bottom: 16px;
+}
+
+@media (max-width: 600px) {
+  .pageContainer {
+    padding: 24px 16px;
+  }
+  
+  .formCard, .legalCard {
+    padding: 24px 20px;
+  }
+  
+  .pageTitle {
+    font-size: 28px;
+    margin-bottom: 24px;
+  }
+
+  .formOptions {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+}
