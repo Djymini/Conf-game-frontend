@@ -1,9 +1,9 @@
 import styles from "./LogoAlt.module.css";
 
-export const LogoAlt = () => {
+export function LogoAlt() {
   return (
-    <div className={styles["logo-alt"]}>
-      <p className={styles["logo-alt-text"]}>CG</p>
+    <div className={styles.logoAlt}>
+      <p className={styles.logoAltText}>CG</p>
     </div>
   );
-};
+}

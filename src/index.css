@@ -7,39 +7,44 @@
   src: url('./assets/fonts/SpaceGrotesk-Regular.woff2') format('woff2');
   font-weight: 400;
   font-style: normal;
+  font-display: swap;
 }
 
 @font-face {
   font-family: 'SpaceGrotesk';
   src: url('./assets/fonts/SpaceGrotesk-Bold.woff2') format('woff2');
-  font-weight: 900;
+  font-weight: 700; /* Changé de 900 à 700 pour correspondre au standard "Bold" */
   font-style: normal;
+  font-display: swap;
 }
 
 @theme {
-  --color-neutral-50: #F2F2F2;
-  --color-neutral-100: #E6E6E6;
-  --color-neutral-200: #C4C4C4;
-  --color-neutral-300: #ADADAD;
-  --color-neutral-400: #969696;
-  --color-neutral-500: #808080;
-  --color-neutral-600: #696969;
-  --color-neutral-700: #525252;
-  --color-neutral-800: #3B3B3B;
-  --color-neutral-900: #242424;
-  --color-neutral-950: #0D0D0D;
+  --font-sans: 'SpaceGrotesk', system-ui, -apple-system, sans-serif;
+  --font-heading: 'SpaceGrotesk', system-ui, -apple-system, sans-serif;
 
-  --color-primary-50: #E6F1FE;
-  --color-primary-100: #BAD9FD;
-  --color-primary-200: #8EC1FB;
-  --color-primary-300: #62A8F9;
-  --color-primary-400: #3590F8;
-  --color-primary-500: #1680F7;
-  --color-primary-600: #0762CA;
-  --color-primary-700: #064D9D;
-  --color-primary-800: #043771;
-  --color-primary-900: #022145;
-  --color-primary-950: #010C19;
+  --color-neutral-50: #EEF2F6;
+  --color-neutral-100: #D0DAE7;
+  --color-neutral-200: #B2C2D7;
+  --color-neutral-300: #93AAC8;
+  --color-neutral-400: #7592B8;
+  --color-neutral-500: #577AA8;
+  --color-neutral-600: #47648A;
+  --color-neutral-700: #374E6C;
+  --color-neutral-800: #28384D;
+  --color-neutral-900: #192330;
+  --color-neutral-950: #090C11;
+
+  --color-primary-50: #E6F0FF;
+  --color-primary-100: #B8D4FF;
+  --color-primary-200: #8AB9FF;
+  --color-primary-300: #5C9DFF;
+  --color-primary-400: #247CFF;
+  --color-primary-500: #0066FF;
+  --color-primary-600: #0054D1;
+  --color-primary-700: #0041A3;
+  --color-primary-800: #002F75;
+  --color-primary-900: #001D47;
+  --color-primary-950: #000A1A;
 
   --color-secondary-50: #FEF3E6;
   --color-secondary-100: #FDDEBA;
@@ -80,11 +85,12 @@
 
 :root {
   --background: var(--color-neutral-50);
+  --background-second: var(--color-neutral-100);
   --text: var(--color-neutral-950);
-  --text-muted: var(--color-neutral-700);
+  --text-muted: var(--color-neutral-800);
   --border: var(--color-neutral-900);
-  --accent: var(--color-primary-400);
-  --accent-bg: var(--color-neutral-400);
+  --accent: var(--color-primary-500);
+  --accent-bg: var(--color-primary-200);
   --accent-border: var(--color-primary-200);
   --shadow:rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
 
@@ -99,11 +105,12 @@
 @media (prefers-color-scheme: dark) {
   :root {
     --background: var(--color-neutral-950);
+    --background-second: var(--color-neutral-900);
     --text: var(--color-neutral-50);
-    --text-muted: var(--color-neutral-300);
+    --text-muted: var(--color-neutral-200);
     --border: var(--color-neutral-100);
     --accent: var(--color-primary-600);
-    --accent-bg: var(--color-neutral-600);
+    --accent-bg: var(--color-primary-800);
     --accent-border: var(--color-primary-800);
     --shadow:rgba(255, 255, 255, 0.4) 0 10px 15px -3px, rgba(255, 255, 255, 0.25) 0 4px 6px -2px;
   }
@@ -120,39 +127,41 @@
   display: flex;
   flex-direction: column;
   box-sizing: border-box;
-  font-family: var(--sans);
+  font-family: var(--font-sans);
+  color: var(--text);
 }
 
 body {
   margin: 0;
-  background-color: var(var(--background));
+  background-color: var(--background);
 }
 
 h1,
-h2 {
+h2,
+h3 {
   font-family: var(--heading);
-  font-weight: 500;
-  color: var(--text-h);
+  font-weight: 700;
 }
 
 h1 {
-  font-size: 56px;
-  letter-spacing: -1.68px;
-  margin: 32px 0;
+  font-size: 48px;
   @media (max-width: 1024px) {
-    font-size: 36px;
+    font-size: 40px;
     margin: 20px 0;
   }
 }
 h2 {
-  font-size: 24px;
-  line-height: 118%;
-  letter-spacing: -0.24px;
-  margin: 0 0 8px;
+  font-size: 40px;
   @media (max-width: 1024px) {
-    font-size: 20px;
+    font-size: 32px;
+  }
+}
+h3 {
+  font-size: 32px;
+  @media (max-width: 1024px) {
+    font-size: 24px;
   }
 }
 p {
-  margin: 0;
+  font-size: 24px;
 }

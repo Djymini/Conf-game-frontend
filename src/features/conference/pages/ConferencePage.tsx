@@ -1,7 +1,11 @@
-export const ConferencePage: React.FC = () => {
+import { AgendaCarousel } from "@/features/conference/components/agenda-carousel/AgendaCarousel";
+import { HighlightingConference } from "@/features/conference/components/highlighting-conference/HighlightingConference";
+
+export function ConferencePage() {
   return (
     <main>
-      <p>Conference page</p>
+      <HighlightingConference />
+      <AgendaCarousel />
     </main>
   );
-};
+}

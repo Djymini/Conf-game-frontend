@@ -9,12 +9,12 @@ interface LinkButtonProps {
   className?: string;
 }
 
-export const LinkButton: React.FC<LinkButtonProps> = ({
+export function LinkButton({
   label,
   link,
   size = "md",
   className,
-}) => {
+}: LinkButtonProps) {
   const navigate = useNavigate();
   return (
     <Button
@@ -25,4 +25,4 @@ export const LinkButton: React.FC<LinkButtonProps> = ({
       onClick={() => navigate(link)}
     />
   );
-};
+}

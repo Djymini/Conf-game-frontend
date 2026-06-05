@@ -12,7 +12,7 @@ interface HeaderProps {
   authenticated: boolean;
 }
 
-export const Header: React.FC<HeaderProps> = ({ authenticated }) => {
+export function Header({ authenticated }: HeaderProps) {
   //const [visible, setVisible] = useState(false);
   const navigate = useNavigate();
 
@@ -31,8 +31,8 @@ export const Header: React.FC<HeaderProps> = ({ authenticated }) => {
   ];
 
   return (
-    <header className={styles["header"]}>
-      <div className={styles["start-header"]}>
+    <header className={styles.header}>
+      <div className={styles.headerStart}>
         <LogoAlt />
         {links.map((link) => (
           <LinkButton
@@ -45,7 +45,7 @@ export const Header: React.FC<HeaderProps> = ({ authenticated }) => {
         <SidebarMenuButton links={linksSidebar} />
       </div>
 
-      <div className={styles["end-header"]}>
+      <div className={styles.headerEnd}>
         {authenticated ? (
           <AuthMenuButton user={{ username: "test", email: "test" }} />
         ) : (
@@ -71,4 +71,4 @@ export const Header: React.FC<HeaderProps> = ({ authenticated }) => {
       </div>
     </header>
   );
-};
+}

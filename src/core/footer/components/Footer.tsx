@@ -1,25 +1,29 @@
 import { LinkButton } from "@/common/components/buttons/link-button/LinkButton";
 import { LogoAlt } from "@/common/components/logo/logo-alt/LogoAlt";
-import React from "react";
 import { Link } from "react-router";
 
-export const Footer: React.FC = () => {
+export function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="w-full bg-neutral-950 text-neutral-300 border-t border-neutral-800 bg-neutral-100 dark:bg-neutral-900">
+    <footer className="w-full text-neutral-300 border-t border-neutral-800 bg-neutral-200 dark:bg-neutral-800">
       <div className="max-w-7xl mx-auto px-4 py-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 text-left">
         <div className="lg:col-span-2 flex flex-col gap-4">
-          <div className="flex items-center gap-2 text-white font-bold text-2xl">
+          <div className="flex items-center gap-2 text-neutral-950 dark:text-neutral-50 font-bold text-2xl font-bold">
             <LogoAlt />
-            <span>ConfGame</span>
+            <h3>Conf Game</h3>
           </div>
-          <p className="text-sm text-neutral-400 max-w-sm leading-relaxed">
+          <p className="text-sm text-neutral-900 dark:text-neutral-100 max-w-sm leading-relaxed">
             La plateforme événementielle dédiée aux passionnés de gaming.
-            Regardez des conferences de manière ludique avec vos proches.
           </p>
-          <div className="flex gap-4 mt-2" id="social">
-            <a href="#" className="hover:text-primary-400 transition-colors">
+          <div
+            className="flex gap-4 mt-2 text-neutral-800 dark:text-neutral-200"
+            id="social"
+          >
+            <a
+              href="#"
+              className="text-neutral-800 dark:text-neutral-200hover:text-primary-400 transition-colors"
+            >
               <i className="pi pi-twitter text-lg"></i>
             </a>
             <a href="#" className="hover:text-primary-400 transition-colors">
@@ -35,9 +39,9 @@ export const Footer: React.FC = () => {
         </div>
 
         <div className="flex flex-col gap-3">
-          <h3 className="text-white font-bold text-sm tracking-wider uppercase">
+          <p className="text-neutral-950 dark:text-neutral-50 font-bold text-sm tracking-wider uppercase">
             Navigation
-          </h3>
+          </p>
           <ul className="flex flex-col gap-2">
             <li>
               <LinkButton label="Accueil" link="/" size="sm" />
@@ -49,9 +53,9 @@ export const Footer: React.FC = () => {
         </div>
 
         <div className="flex flex-col gap-3">
-          <h3 className="text-white font-bold text-sm tracking-wider uppercase">
+          <p className="text-neutral-950 dark:text-neutral-50 font-bold text-sm tracking-wider uppercase">
             Communauté
-          </h3>
+          </p>
           <ul className="flex flex-col gap-2">
             <li>
               <LinkButton label="S'inscrire" link="/register" size="sm" />
@@ -63,26 +67,26 @@ export const Footer: React.FC = () => {
         </div>
 
         <div className="flex flex-col gap-3">
-          <h3 className="text-white font-bold text-sm tracking-wider uppercase">
+          <p className="text-neutral-950 dark:text-neutral-50 font-bold text-sm tracking-wider uppercase">
             Contact
-          </h3>
-          <ul className="flex flex-col gap-2 text-sm text-neutral-400">
+          </p>
+          <ul className="flex flex-col gap-2 text-sm text-neutral-900 dark:text-neutral-100">
             <li className="flex items-center gap-2">
-              <i className="pi pi-envelope text-neutral-500"></i>
+              <i className="pi pi-envelope text-neutral-900 dark:text-neutral-100"></i>
               <span className="hover:text-neutral-200 cursor-pointer">
                 contact@confgame.com
               </span>
             </li>
             <li className="flex items-center gap-2">
-              <i className="pi pi-map-marker text-neutral-500"></i>
+              <i className="pi pi-map-marker text-neutral-900 dark:text-neutral-100"></i>
               <span>Tours, France</span>
             </li>
           </ul>
         </div>
       </div>
 
-      <div className="w-full border-t border-neutral-900 bg-neutral-950/50">
-        <div className="max-w-7xl mx-auto px-4 py-6 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-neutral-500">
+      <div className="w-full border-t border-neutral-100 bg-neutral-50 dark:border-neutral-900 dark:bg-neutral-950">
+        <div className="max-w-7xl mx-auto px-4 py-6 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-neutral-800 dark:text-neutral-200">
           <div>&copy; {currentYear} ConfGame. Tous droits réservés.</div>
           <div className="flex gap-6 items-center">
             <Link
@@ -105,4 +109,4 @@ export const Footer: React.FC = () => {
       </div>
     </footer>
   );
-};
+}

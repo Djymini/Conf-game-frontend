@@ -1,9 +1,9 @@
 type ButtonSize = "sm" | "md" | "lg";
 
 const sizeClasses: Record<ButtonSize, string> = {
-  sm: "text-xs !py-1.5 !px-3 gap-1.5",
-  md: "text-sm sm:text-base !py-2 !px-4 gap-2",
-  lg: "text-lg sm:text-xl !py-3 !px-6 gap-3",
+  sm: "!text-sm !py-1.5 !px-3 gap-1.5",
+  md: "text-base sm:text-lg !py-2 !px-4 gap-2",
+  lg: "text-xl sm:text-2xl !py-3 !px-6 gap-3",
 };
 
 const iconSizeClasses: Record<ButtonSize, string> = {
@@ -40,8 +40,8 @@ export const PrimaryButtonOutlinePt = (
       externalClass,
       "w-full sm:w-auto flex items-center justify-center font-bold !rounded-full border cursor-pointer transition duration-150 active:scale-95 select-none",
       sizeClasses[size],
-      "bg-transparent hover:bg-neutral-200 active:bg-neutral-300 text-neutral-900 hover:text-neutral-700 border-neutral-300",
-      "dark:border-neutral-700 dark:text-neutral-200 dark:hover:bg-neutral-800 dark:dark:active:bg-neutral-700 dark:hover:text-neutral-100",
+      "bg-transparent hover:bg-neutral-200 active:bg-neutral-300 !text-neutral-900 hover:text-neutral-700 border-neutral-300",
+      "dark:border-neutral-700 dark:!text-neutral-100 dark:hover:bg-neutral-800 dark:dark:active:bg-neutral-700 dark:hover:text-neutral-100",
     ].join(" "),
   }),
 

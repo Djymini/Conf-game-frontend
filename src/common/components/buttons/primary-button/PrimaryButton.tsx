@@ -13,7 +13,7 @@ interface PrimaryButtonProps {
   action: () => any;
 }
 
-export const PrimaryButton: React.FC<PrimaryButtonProps> = ({
+export function PrimaryButton({
   label,
   outlined,
   icon,
@@ -21,7 +21,7 @@ export const PrimaryButton: React.FC<PrimaryButtonProps> = ({
   size = "md",
   className,
   action,
-}) => {
+}: PrimaryButtonProps) {
   return (
     <Button
       label={label}
@@ -35,4 +35,4 @@ export const PrimaryButton: React.FC<PrimaryButtonProps> = ({
       onClick={action}
     />
   );
-};
+}

@@ -8,7 +8,7 @@ interface AuthMenuButtonProps {
   user: User;
 }
 
-export const AuthMenuButton: React.FC<AuthMenuButtonProps> = ({ user }) => {
+export function AuthMenuButton({ user }: AuthMenuButtonProps) {
   const menuRight = useRef<Menu>(null);
 
   const items = [
@@ -46,4 +46,4 @@ export const AuthMenuButton: React.FC<AuthMenuButtonProps> = ({ user }) => {
       />
     </>
   );
-};
+}

@@ -1,7 +1,13 @@
-export const HomePage: React.FC = () => {
+import { SectionIntro } from "../components/section-introduction/SectionIntro";
+import { SectionPresentation } from "../components/section-presentation/SectionPresentation";
+import { SectionTutoriel } from "../components/section-tutoriel/SectionTutoriel";
+
+export function HomePage() {
   return (
     <main>
-      <p>Home page</p>
+      <SectionIntro />
+      <SectionPresentation />
+      <SectionTutoriel />
     </main>
   );
-};
+}
