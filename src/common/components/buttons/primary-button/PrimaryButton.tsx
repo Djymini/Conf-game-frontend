@@ -7,10 +7,11 @@ interface PrimaryButtonProps {
   outlined: boolean;
   icon?: string;
   iconPosition?: "right" | "left" | "top" | "bottom";
+  type: "submit" | "reset" | "button";
   size?: "sm" | "md" | "lg";
   className?: string;
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  action: () => any;
+  action?: () => any;
 }
 
 export function PrimaryButton({
@@ -18,12 +19,14 @@ export function PrimaryButton({
   outlined,
   icon,
   iconPosition,
+  type = "button",
   size = "md",
   className,
   action,
 }: PrimaryButtonProps) {
   return (
     <Button
+      type={type}
       label={label}
       pt={
         outlined

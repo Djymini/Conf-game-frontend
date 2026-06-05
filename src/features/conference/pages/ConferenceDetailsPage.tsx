@@ -1,4 +1,3 @@
-import React from "react";
 import { ConferenceBanner } from "../components/conference-banner/ConferenceBanner";
 import { ConferenceInformations } from "../components/conference-informations/ConferenceInformations";
 

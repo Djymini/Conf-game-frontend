@@ -90,9 +90,15 @@
   --text-muted: var(--color-neutral-800);
   --border: var(--color-neutral-900);
   --accent: var(--color-primary-500);
+  --accent-hover: var(--color-primary-600);
+  --accent-focus: var(--color-primary-700);
   --accent-bg: var(--color-primary-200);
   --accent-border: var(--color-primary-200);
   --shadow:rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
+  
+  --card-dark: var(--color-neutral-200);
+  --input-border: var(--color-neutral-400);
+  --input-focus: var(--color-primary-300);
 
   --sans: system-ui, 'SpaceGrotesk', SpaceGrotesk, sans-serif;
   --heading: system-ui, 'SpaceGrotesk', SpaceGrotesk, sans-serif;
@@ -109,10 +115,16 @@
     --text: var(--color-neutral-50);
     --text-muted: var(--color-neutral-200);
     --border: var(--color-neutral-100);
-    --accent: var(--color-primary-600);
+    --accent: var(--color-primary-500);
+    --accent-hover: var(--color-primary-400);
+    --accent-focus: var(--color-primary-300);
     --accent-bg: var(--color-primary-800);
     --accent-border: var(--color-primary-800);
     --shadow:rgba(255, 255, 255, 0.4) 0 10px 15px -3px, rgba(255, 255, 255, 0.25) 0 4px 6px -2px;
+
+    --card-dark: var(--color-neutral-800);
+    --input-border: var(--color-neutral-600);
+    --input-focus: var(--color-primary-700);
   }
 
   #social .button-icon {

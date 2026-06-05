@@ -1,7 +1,9 @@
-export const ContactPage: React.FC = () => {
+import { FormContact } from "../components/FormContact";
+
+export function ContactPage() {
   return (
     <main>
-      <p>Contact page</p>
+      <FormContact />
     </main>
   );
-};
+}
